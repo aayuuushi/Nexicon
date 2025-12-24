@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="images/nexicon-logo.png" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexicon</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-image: url(images/bg.jpg);
+        background-color: #f5f5f5;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      .container {
+        background-color: #fff;
+        padding: 40px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        width: 350px;
+      }
+      h1 {
+        font-size: 22px;
+        margin-bottom: 20px;
+      }
+      label {
+        font-size: 16px;
+        margin-bottom: 10px;
+      }
+      input[type="email"],
+      input[type="submit"] {
+        width: 100%;
+        padding: 12px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+      }
+      input[type="submit"] {
+        background-color: #0078d4;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+      input[type="submit"]:hover {
+        background-color: #005ea1;
+      }
+      .radio-group {
+        margin-bottom: 20px;
+      }
+      .radio-group label {
+        margin-left: 10px;
+        font-size: 14px;
+      }
+      .forgot {
+        font-size: 14px;
+        color: #0078d4;
+        text-decoration: none;
+      }
+      .forgot:hover {
+        text-decoration: underline;
+      }
+      .captcha-text {
+        font-size: 12px;
+        color: #666;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Update password, email or phone</h1>
+      <form>
+        <div class="radio-group">
+          <input type="radio" id="email-option" name="reset-option" checked />
+          <label for="email-option">Email</label>
+          <br />
+          <input type="radio" id="sms-option" name="reset-option" />
+          <label for="sms-option">Text Message (SMS)</label>
+        </div>
+        <label for="email"
+          >We will send you an email with instructions on how to reset your
+          password.</label
+        >
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="name@example.com"
+          required
+        />
+
+        <a href="sign-up.html"><input type="submit" value="Email Me" /></a>
+
+        <a href="#" class="forgot"
+          >I can't remember my email address or phone number.</a
+        >
+      </form>
+      <p class="captcha-text">
+        This page is protected by Google reCAPTCHA to ensure you're not a bot.
+        <a href="#">Learn more.</a>
+      </p>
+    </div>
+  </body>
+</html>
